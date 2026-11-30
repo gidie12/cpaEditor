@@ -1,4 +1,0 @@
-# PersistDuration
-
-## Type
-- `duration`
