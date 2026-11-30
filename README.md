@@ -1,5 +1,10 @@
 # CPA Editor
 
+> **This project moved.** The CPA Editor is now the **CPA Architect Editor**: free to use, with Pro features for a
+> license key. Download new versions from [gidie12/cpa-architect-releases](https://github.com/gidie12/cpa-architect-releases/releases/latest).
+> Release v2.0.0 of this repository is that editor, so the update check of older versions finds it; after that, updates
+> come from the new location. This repository keeps the Python version for reference and gets no new releases.
+
 Desktop application (Tkinter) for viewing and editing ebXML CPA files (Collaboration Protocol Agreement, `cpp-cpa-2_0.xsd`).
 
 ![CPA Editor with the Certificates tab open](docs/images/certificates.png)
