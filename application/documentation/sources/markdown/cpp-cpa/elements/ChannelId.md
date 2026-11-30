@@ -1,4 +1,0 @@
-# ChannelId
-
-## Type
-- `IDREF`
